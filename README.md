@@ -1,5 +1,6 @@
 ## P16 Presentations in PDF
-Check the repo
+Check the repo ./file_paths.md
+
 
 ## Video Presentations
 Please visit our youtube channel
