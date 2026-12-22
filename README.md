@@ -1,5 +1,5 @@
 ## P16 Presentations in PDF
-Check the repo ./file_paths.md
+Check the [List of presentations](./file_paths.md)
 
 
 ## Video Presentations
